@@ -1,0 +1,44 @@
+Com base nos documentos fornecidos, aqui está o máximo de informações e dados estruturados para a criação da sua landing page do produto **"Pense Como Hacker"**:
+
+### 1. Proposta de Valor e Identidade do Produto
+*   **Nome do Produto:** Combo Pense Como Hacker: A Estratégia Definitiva para Dominar Concursos e IAs.
+*   **Autor/Criador:** Elizeu Barbosa Abreu.
+*   **Slogan Sugerido:** "Não estude mais, estude melhor!".
+*   **Público-Alvo:** Concurseiros que sentem que estudam muito sem ter resultados, sofrem com a "obesidade mental" de PDFs e não sabem usar Inteligência Artificial de forma profunda.
+
+### 2. O Problema (Pontos de Dor)
+*   **Consumo Passivo:** Assistir aulas e ler PDFs sem um sistema de retenção eficiente, levando ao esquecimento rápido.
+*   **Desempenho Estagnado:** Horas de estudo que não se traduzem em melhora nos simulados.
+*   **Uso Superficial da IA:** Frustração com respostas genéricas do ChatGPT que não ajudam na hora da prova.
+*   **O "Branco" no Exame:** Sofrer com a falta de memória no dia da prova por falta de técnicas de recuperação ativa.
+
+### 3. A Solução: Os Três Pilares do Combo
+O produto é composto por **3 e-books pelo preço de um**, focados em transformar o estudante em um "hacker de resultados":
+1.  **Prompts Inteligentes:** Ensina a estrutura oculta por trás de comandos perfeitos usando o **Método H.A.C.K.E.R.** para gerar automação real.
+2.  **ChatGPT e NotebookLM para Concurseiros:** Como transformar a IA em um professor particular 24 horas e usar o NotebookLM para criar conexões inteligentes entre conteúdos.
+3.  **Truques para Concurseiros:** Aplicação do **Princípio 80/20** (foco no que realmente cai) e técnicas de **Recuperação Ativa**.
+
+### 4. O Método H.A.C.K.E.R. (O Diferencial)
+A landing page deve destacar esta metodologia exclusiva que serve tanto para comandar IAs quanto para organizar a rotina de estudos:
+*   **H**abilidade (Papel)
+*   **A**ção (Tarefa)
+*   **C**ontexto (Direcionamento)
+*   **K**ódigo/Kiclo (Estrutura/Rotina)
+*   **E**specificações/Eficiência (Regras/Tempo)
+*   **R**efinamento (Ajuste Contínuo)
+
+### 5. Oferta e Checkout
+*   **Preço Promocional:** **$6.33** (valor total com taxas incluídas, conforme o checkout da Kiwify).
+*   **Plataforma de Pagamento:** Kiwify (processadora oficial que garante segurança e faturamento).
+*   **Garantia de Segurança:** Proteção de dados com criptografia de nível bancário.
+*   **Call to Action (CTA):** "ADQUIRIR O COMBO PENSE COMO HACKER".
+
+### 6. Autoridade e Prova Social
+*   **Sobre o Autor:** Elizeu Barbosa Abreu é criador de conteúdo focado em tecnologia (Python), biologia e temas cristãos, com uma base de seguidores e ideias voltadas para levar o estudante ao "próximo nível".
+*   **Programa de Afiliados:** Possibilidade de ganhar até 50% de comissão ao promover o produto.
+
+### 7. Elementos Visuais e Tags para SEO
+*   **Tags Relacionadas:** Inteligência artificial, ChatGPT, concurso, produtividade, prompt, NotebookLM, educação, estudo e tecnologia.
+*   **Canais de Compartilhamento:** Facebook, LinkedIn e WhatsApp.
+
+Esses dados fornecem a estrutura completa, desde a captura da atenção (dor do cliente) até o fechamento da venda (preço e segurança) para a sua landing page.

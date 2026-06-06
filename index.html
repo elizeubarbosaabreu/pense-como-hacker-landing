@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combo Pense Como Hacker - Domine Concursos e IAs</title>
+    <meta name="description" content="A Estratégia Definitiva para Dominar Concursos e IAs. 3 e-books pelo preço de 1. Método H.A.C.K.E.R. exclusivo.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a2e; overflow-x: hidden; }
+
+        .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #0f0c29 0%, #1a1a2e 50%, #16213e 100%);
+            color: #fff; padding: 80px 0 60px; text-align: center; position: relative;
+        }
+        .hero::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+        .hero-badge {
+            display: inline-block; background: #e94560; padding: 6px 18px; border-radius: 20px;
+            font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px;
+        }
+        .hero-content { display: flex; align-items: center; gap: 48px; flex-wrap: wrap; justify-content: center; }
+        .hero-text { flex: 1; min-width: 300px; }
+        .hero-mockup { flex: 0 0 320px; }
+        .hero-mockup img { width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 40px rgba(0,0,0,.3); }
+        .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.2; margin-bottom: 16px; }
+        .hero h1 span { color: #e94560; }
+        .hero-sub { font-size: clamp(1rem, 2.5vw, 1.2rem); color: #a0a0b8; max-width: 640px; margin: 0 auto 32px; line-height: 1.6; }
+        .hero-cta {
+            display: inline-block; background: #e94560; color: #fff; padding: 18px 48px;
+            font-size: 1.1rem; font-weight: 700; border-radius: 8px; text-decoration: none;
+            transition: transform .2s, box-shadow .2s; box-shadow: 0 4px 24px rgba(233,69,96,.4);
+        }
+        .hero-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(233,69,96,.5); }
+        .hero-price { margin-top: 20px; font-size: 1.8rem; font-weight: 800; }
+        .hero-price span { font-size: 1rem; font-weight: 400; color: #a0a0b8; text-decoration: line-through; margin-right: 12px; }
+        .hero-price small { display: block; font-size: 0.8rem; color: #a0a0b8; font-weight: 400; margin-top: 4px; }
+        .hero-selo { margin-top: 16px; display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; font-size: 14px; color: #a0a0b8; }
+        .hero-selo span { display: flex; align-items: center; gap: 6px; }
+
+        /* PAIN */
+        .pain { padding: 80px 0; background: #f8f9fc; }
+        .pain h2 { text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 48px; }
+        .pain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+        .pain-card {
+            background: #fff; border-radius: 12px; padding: 32px 24px; text-align: center;
+            box-shadow: 0 2px 12px rgba(0,0,0,.06); transition: transform .2s;
+        }
+        .pain-card:hover { transform: translateY(-4px); }
+        .pain-card .icon { font-size: 2.4rem; margin-bottom: 16px; }
+        .pain-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+        .pain-card p { font-size: 0.9rem; color: #555; line-height: 1.5; }
+
+        /* SOLUTION */
+        .solution { padding: 80px 0; background: #fff; }
+        .solution h2 { text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 8px; }
+        .solution-sub { text-align: center; color: #666; margin-bottom: 48px; font-size: 1.05rem; }
+        .solution-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+        .solution-card {
+            border-radius: 16px; padding: 28px; position: relative; overflow: hidden;
+            border: 1px solid #eee; transition: transform .2s, box-shadow .2s;
+            display: flex; flex-direction: column; align-items: center; text-align: center;
+        }
+        .solution-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,.08); }
+        .solution-card .ebook-cover { width: 100%; max-width: 220px; height: auto; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 4px 20px rgba(0,0,0,.12); }
+        .solution-card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+        .solution-card p { font-size: 0.92rem; color: #555; line-height: 1.6; }
+
+        /* METHOD */
+        .method { padding: 80px 0; background: #0f0c29; color: #fff; }
+        .method h2 { text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 8px; }
+        .method-sub { text-align: center; color: #a0a0b8; margin-bottom: 48px; }
+        .method-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; }
+        .method-item {
+            background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 12px;
+            padding: 24px 16px; text-align: center; backdrop-filter: blur(4px);
+        }
+        .method-item .letter { font-size: 2rem; font-weight: 900; color: #e94560; display: block; margin-bottom: 4px; }
+        .method-item .word { font-weight: 600; font-size: 0.95rem; }
+        .method-item .desc { font-size: 0.78rem; color: #a0a0b8; margin-top: 4px; }
+
+        /* PRICING */
+        .pricing { padding: 80px 0; background: #f8f9fc; text-align: center; }
+        .pricing h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 8px; }
+        .pricing-sub { color: #666; margin-bottom: 40px; }
+        .pricing-card {
+            background: #fff; border-radius: 20px; padding: 48px 32px; max-width: 420px; margin: 0 auto;
+            box-shadow: 0 4px 40px rgba(0,0,0,.08); border: 2px solid #e94560; position: relative;
+        }
+        .pricing-card .tag {
+            position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+            background: #e94560; color: #fff; padding: 6px 24px; border-radius: 20px;
+            font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+        }
+        .pricing-card .old-price { font-size: 1.2rem; color: #999; text-decoration: line-through; }
+        .pricing-card .current-price { font-size: 3rem; font-weight: 900; color: #1a1a2e; margin: 8px 0; }
+        .pricing-card .current-price small { font-size: 1rem; font-weight: 400; }
+        .pricing-card .info { color: #666; font-size: 0.9rem; margin-bottom: 24px; }
+        .pricing-card ul { list-style: none; text-align: left; margin-bottom: 28px; }
+        .pricing-card ul li { padding: 8px 0; font-size: 0.92rem; display: flex; align-items: center; gap: 10px; }
+        .pricing-card ul li::before { content: '✓'; color: #e94560; font-weight: 700; font-size: 1.1rem; }
+        .pricing-cta {
+            display: block; background: #e94560; color: #fff; padding: 16px; border-radius: 8px;
+            font-size: 1.05rem; font-weight: 700; text-decoration: none; transition: transform .2s, box-shadow .2s;
+            box-shadow: 0 4px 24px rgba(233,69,96,.4);
+        }
+        .pricing-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(233,69,96,.5); }
+        .pricing-card .selos { margin-top: 16px; display: flex; justify-content: center; gap: 20px; font-size: 13px; color: #888; }
+        .pricing-card .selos span { display: flex; align-items: center; gap: 4px; }
+
+        /* AUTHOR */
+        .author { padding: 80px 0; background: #fff; }
+        .author-inner { display: flex; align-items: center; gap: 48px; flex-wrap: wrap; justify-content: center; }
+        .author-avatar {
+            width: 160px; height: 160px; border-radius: 50%; flex-shrink: 0; overflow: hidden;
+            border: 3px solid #e94560;
+        }
+        .author-avatar img { width: 100%; height: 100%; object-fit: cover; }
+        .author-text { max-width: 560px; }
+        .author-text h2 { font-size: 1.6rem; margin-bottom: 4px; }
+        .author-text .role { color: #e94560; font-weight: 600; margin-bottom: 12px; }
+        .author-text p { color: #555; line-height: 1.7; }
+        .author-text .afiliado {
+            margin-top: 16px; background: #f8f9fc; border-radius: 8px; padding: 16px 20px; font-size: 0.9rem; color: #333;
+        }
+        .author-text .afiliado strong { color: #e94560; }
+
+        /* FOOTER */
+        footer { padding: 32px 0; background: #0f0c29; color: #666; text-align: center; font-size: 13px; }
+        footer a { color: #a0a0b8; text-decoration: none; }
+        footer a:hover { color: #fff; }
+
+        @media (max-width: 768px) {
+            .hero-content { flex-direction: column-reverse; }
+            .hero-mockup { flex: 0 0 auto; max-width: 240px; }
+        }
+        @media (max-width: 640px) {
+            .hero { padding: 60px 0 40px; }
+            .pricing-card { padding: 36px 20px; }
+            .author-inner { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">🔥 3 E-books pelo Preço de 1</div>
+                <h1>Pare de Estudar <span>Sem Resultado</span> —<br>Domine Concursos e IAs de uma Vez</h1>
+                <p class="hero-sub">
+                    O combo <strong>Pense Como Hacker</strong> ensina o método H.A.C.K.E.R. para estudar com inteligência,
+                    usar IA como professor particular e focar no que realmente aprova.
+                </p>
+                <a href="https://pay.kiwify.com.br/reHtqBq" class="hero-cta">ADQUIRIR O COMBO PENSE COMO HACKER</a>
+        <div class="hero-price">
+            <span>R$ 97</span> R$ 27
+            <small>ou 6x de R$ 5,07</small>
+        </div>
+                <div class="hero-selo">
+                    <span>🔒 Pagamento 100% Seguro</span>
+                    <span>📥 Acesso Imediato</span>
+                    <span>📱 Suporte via E-mail</span>
+                </div>
+            </div>
+            <div class="hero-mockup">
+                <img src="images/Mockup%20com%20os%203%20ebooks.png" alt="Mockup dos 3 e-books Pense Como Hacker" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="pain">
+    <div class="container">
+        <h2>Você Reconhece Algum Destes Problemas?</h2>
+        <div class="pain-grid">
+            <div class="pain-card">
+                <div class="icon">📖</div>
+                <h3>Consumo Passivo</h3>
+                <p>Você lê PDFs e assiste aulas, mas esquece tudo em dias. Sem retenção, não há aprovação.</p>
+            </div>
+            <div class="pain-card">
+                <div class="icon">📉</div>
+                <h3>Desempenho Estagnado</h3>
+                <p>Horas de estudo que não viram evolução nos simulados. O esforço não está gerando resultado.</p>
+            </div>
+            <div class="pain-card">
+                <div class="icon">🤖</div>
+                <h3>Uso Superficial da IA</h3>
+                <p>ChatGPT dá respostas genéricas que não te ajudam na prova. Você não sabe extrair o potencial real.</p>
+            </div>
+            <div class="pain-card">
+                <div class="icon">😰</div>
+                <h3>O "Branco" no Exame</h3>
+                <p>Sem técnicas de recuperação ativa, sua mente trava na hora decisiva.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="solution">
+    <div class="container">
+        <h2>A Solução em 3 Pilares</h2>
+        <p class="solution-sub">Transforme sua forma de estudar com o combo completo</p>
+        <div class="solution-grid">
+            <div class="solution-card">
+                <img class="ebook-cover" src="images/Ebook%20Pense%20como%20Hacker%3A%20Prompts%20Inteligentes.png" alt="Ebook Prompts Inteligentes" loading="lazy">
+                <h3>📘 Prompts Inteligentes</h3>
+                <p>Domine o <strong>Método H.A.C.K.E.R.</strong> para criar comandos perfeitos e automatizar seu aprendizado com IA.</p>
+            </div>
+            <div class="solution-card">
+                <img class="ebook-cover" src="images/Ebook%20Pense%20Como%20Hacker%3A%20ChatGPT%20e%20NotebookLm%20para%20Concurseiros.png" alt="Ebook ChatGPT e NotebookLM para Concurseiros" loading="lazy">
+                <h3>🤖 ChatGPT &amp; NotebookLM para Concurseiros</h3>
+                <p>Transforme a IA em um professor particular 24h. Use o NotebookLM para conectar conteúdos e turbinar a memorização.</p>
+            </div>
+            <div class="solution-card">
+                <img class="ebook-cover" src="images/Ebook%20Pense%20Como%20Hacker%3A%20Prompts%20paa%20Concurseiros.png" alt="Ebook Prompts para Concurseiros" loading="lazy">
+                <h3>⚡ Truques para Concurseiros</h3>
+                <p>Aplique o <strong>Princípio 80/20</strong> (foco no que realmente cai) e técnicas de <strong>Recuperação Ativa</strong> para nunca mais esquecer.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="method">
+    <div class="container">
+        <h2>⚡ Método H.A.C.K.E.R.</h2>
+        <p class="method-sub">A metodologia exclusiva que ensina a hackear seus estudos e comandos de IA</p>
+        <div class="method-grid">
+            <div class="method-item">
+                <span class="letter">H</span>
+                <span class="word">Habilidade</span>
+                <span class="desc">Defina seu papel</span>
+            </div>
+            <div class="method-item">
+                <span class="letter">A</span>
+                <span class="word">Ação</span>
+                <span class="desc">Determine a tarefa</span>
+            </div>
+            <div class="method-item">
+                <span class="letter">C</span>
+                <span class="word">Contexto</span>
+                <span class="desc">Direcione o foco</span>
+            </div>
+            <div class="method-item">
+                <span class="letter">K</span>
+                <span class="word">Kiclo</span>
+                <span class="desc">Estruture a rotina</span>
+            </div>
+            <div class="method-item">
+                <span class="letter">E</span>
+                <span class="word">Eficiência</span>
+                <span class="desc">Regras e tempo</span>
+            </div>
+            <div class="method-item">
+                <span class="letter">R</span>
+                <span class="word">Refinamento</span>
+                <span class="desc">Ajuste contínuo</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="pricing">
+    <div class="container">
+        <h2>Garanta Seu Combo Agora</h2>
+        <p class="pricing-sub">Oferta especial de lançamento por tempo limitado</p>
+        <div class="pricing-card">
+            <div class="tag">🔥 MAIS VENDIDO</div>
+            <div class="old-price">De R$ 97</div>
+            <div class="current-price">R$ 27 <small>ou 6x R$ 5,07</small></div>
+            <p class="info">3 e-books pelo preço de 1 • Pagamento seguro via Kiwify</p>
+            <ul>
+                <li>3 e-books completos em PDF</li>
+                <li>Método H.A.C.K.E.R. exclusivo</li>
+                <li>Acesso imediato após confirmação</li>
+                <li>7 dias de garantia incondicional</li>
+                <li>Suporte direto com o autor</li>
+            </ul>
+            <a href="https://pay.kiwify.com.br/reHtqBq" class="pricing-cta">ADQUIRIR O COMBO PENSE COMO HACKER</a>
+            <div class="selos">
+                <span>🔒 Pagamento 100% Seguro</span>
+                <span>📥 Acesso Imediato</span>
+                <span>🛡️ Criptografia Bancária</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="author">
+    <div class="container author-inner">
+        <div class="author-avatar"><img src="images/autor.jpg" alt="Elizeu Barbosa Abreu" loading="lazy"></div>
+        <div class="author-text">
+            <h2>Elizeu Barbosa Abreu</h2>
+            <div class="role">Criador do Método H.A.C.K.E.R.</div>
+            <p>Criador de conteúdo focado em tecnologia (Python), biologia e temas cristãos. Sua missão é levar o estudante ao <strong>próximo nível</strong> combinando inteligência artificial com estratégias de aprendizado comprovadas.</p>
+            <div class="afiliado">
+                💰 <strong>Ganhe até 50% de comissão</strong> como afiliado. Promova o produto e lucre enquanto ajuda mais pessoas a estudar melhor.
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Elizeu Barbosa Abreu — <a href="https://pay.kiwify.com.br/reHtqBq">Termos de Uso</a> | <a href="https://pay.kiwify.com.br/reHtqBq">Política de Privacidade</a></p>
+        <p style="margin-top:6px;">Pague com segurança pela <strong>Kiwify</strong> — plataforma oficial de pagamentos</p>
+    </div>
+</footer>
+
+</body>
+</html>
